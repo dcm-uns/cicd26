@@ -3,7 +3,7 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
-  res.json({ message: 'hola mundo', datetime: new Date().toISOString() });
+  res.json({ message: 'hola mundo IAW', datetime: new Date().toISOString() });
 });
 
 app.get('/health', (req, res) => {
