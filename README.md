@@ -17,3 +17,12 @@ Para ejecutar las pruebas con Supertest, sin iniciar el servidor por separado:
 ```sh
 npm test
 ```
+
+## Docker
+
+Para construir y ejecutar la imagen:
+
+```sh
+docker build -t microservicio-express .
+docker run --rm -p 3000:3000 microservicio-express
+```
