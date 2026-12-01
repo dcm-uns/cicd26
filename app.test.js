@@ -25,5 +25,5 @@ test('GET /health devuelve el estado del servicio', async () => {
     .expect('Content-Type', /json/)
     .expect(200);
 
-  assert.deepEqual(response.body, { status: 'roto' });
+  assert.deepEqual(response.body, { status: 'ok' });
 });
