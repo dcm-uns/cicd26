@@ -12,7 +12,7 @@ app.get('/health', (req, res) => {
 
 if (require.main === module) {
   app.listen(3000, () => {
-    console.log('Microservicio escuchando en el puerto 3000');
+    console.log('Microservicio -- escuchando en el puerto 3000');
   });
 }
 
